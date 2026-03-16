@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<script type="module" src="https://unpkg.com/cally"></script>
+</head>
+<body>
+    <button class="btn btn-neutral">Neutral</button>
+<button class="btn btn-primary">Primary</button>
+<button class="btn btn-secondary">Secondary</button>
+<button class="btn btn-accent">Accent</button>
+<button class="btn btn-info">Info</button>
+<button class="btn btn-success">Success</button>
+<button class="btn btn-warning">Warning</button>
+<button class="btn btn-error">Error</button>
+    
+<!--
+* Import Cally web component from CDN
+<script type="module" src="https://unpkg.com/cally"></script>
+
+* Or install as a dependency:
+npm i cally
+* and import it in JS
+import "cally";
+-->
+
+<calendar-date class="cally bg-base-100 border border-base-300 shadow-lg rounded-box">
+  <svg aria-label="Previous" class="fill-current size-4" slot="previous" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="M15.75 19.5 8.25 12l7.5-7.5"></path></svg>
+  <svg aria-label="Next" class="fill-current size-4" slot="next" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="m8.25 4.5 7.5 7.5-7.5 7.5"></path></svg>
+  <calendar-month></calendar-month>
+</calendar-date>
+
+<img
+  class="mask mask-star"
+  src="https://img.daisyui.com/images/stock/photo-1567653418876-5bb0e566e1c2.webp" />
+
+  <div class="chat chat-start">
+  <div class="chat-bubble chat-bubble-primary">What kind of nonsense is this</div>
+</div>
+<div class="chat chat-start">
+  <div class="chat-bubble chat-bubble-secondary">
+    Put me on the Council and not make me a Master!??
+  </div>
+</div>
+<div class="chat chat-start">
+  <div class="chat-bubble chat-bubble-accent">
+    That's never been done in the history of the Jedi.
+  </div>
+</div>
+<div class="chat chat-start">
+  <div class="chat-bubble chat-bubble-neutral">It's insulting!</div>
+</div>
+<div class="chat chat-end">
+  <div class="chat-bubble chat-bubble-info">Calm down, MAS .</div>
+</div>
+<div class="chat chat-end">
+  <div class="chat-bubble chat-bubble-success">You have been given a great honor.</div>
+</div>
+<div class="chat chat-end">
+  <div class="chat-bubble chat-bubble-warning">To be on the Council at your age.</div>
+</div>
+<div class="chat chat-end">
+  <div class="chat-bubble chat-bubble-error">It's never happened before.</div>
+</div>
+
+<div class="card bg-base-100 w-96 shadow-sm">
+  <figure>
+    <img
+      src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+      alt="Shoes" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">
+      Card Title
+      <div class="badge badge-secondary">NEW</div>
+    </h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+      <div class="badge badge-outline">Fashion</div>
+      <div class="badge badge-outline">Products</div>
+    </div>
+  </div>
+</div>
+
+<div class="carousel rounded-box">
+  <div class="carousel-item">
+    <img
+      src="https://img.daisyui.com/images/stock/photo-1559703248-dcaaec9fab78.webp"
+      alt="Burger" />
+  </div>
+  <div class="carousel-item">
+    <img
+      src="https://img.daisyui.com/images/stock/photo-1565098772267-60af42b81ef2.webp"
+      alt="Burger" />
+  </div>
+  <div class="carousel-item">
+    <img
+      src="https://img.daisyui.com/images/stock/photo-1572635148818-ef6fd45eb394.webp"
+      alt="Burger" />
+  </div>
+  <div class="carousel-item">
+    <img
+      src="https://img.daisyui.com/images/stock/photo-1494253109108-2e30c049369b.webp"
+      alt="Burger" />
+  </div>
+  <div class="carousel-item">
+    <img
+      src="https://img.daisyui.com/images/stock/photo-1550258987-190a2d41a8ba.webp"
+      alt="Burger" />
+  </div>
+  <div class="carousel-item">
+    <img
+      src="https://img.daisyui.com/images/stock/photo-1559181567-c3190ca9959b.webp"
+      alt="Burger" />
+  </div>
+  <div class="carousel-item">
+    <img
+      src="https://img.daisyui.com/images/stock/photo-1601004890684-d8cbf643f5f2.webp"
+      alt="Burger" />
+  </div>
+</div>
+
+<div class="avatar">
+  <div class="mask mask-heart w-24">
+    <img src="https://img.daisyui.com/images/profile/demo/distracted3@192.webp" />
+  </div>
+</div>
+<div class="avatar">
+  <div class="mask mask-squircle w-24">
+    <img src="https://img.daisyui.com/images/profile/demo/distracted1@192.webp" />
+  </div>
+</div>
+<div class="avatar">
+  <div class="mask mask-hexagon-2 w-24">
+    <img src="https://img.daisyui.com/images/profile/demo/distracted2@192.webp" />
+  </div>
+</div>
+
+<figure class="diff aspect-16/9" tabindex="0">
+  <div class="diff-item-1" role="img" tabindex="0">
+    <div class="bg-primary text-primary-content grid place-content-center text-9xl font-black">
+      MAS
+    </div>
+  </div>
+  <div class="diff-item-2" role="img">
+    <div class="bg-base-200 grid place-content-center text-9xl font-black">MAS</div>
+  </div>
+  <div class="diff-resizer"></div>
+</figure>
+
+<div class="flex gap-5">
+  <div>
+    <span class="countdown font-mono text-4xl">
+      <span style="--value:15;" aria-live="polite" aria-label="15">15</span>
+    </span>
+    days
+  </div>
+  <div>
+    <span class="countdown font-mono text-4xl">
+      <span style="--value:10;" aria-live="polite" aria-label="10">10</span>
+    </span>
+    hours
+  </div>
+  <div>
+    <span class="countdown font-mono text-4xl">
+      <span style="--value:24;" aria-live="polite" aria-label="24">24</span>
+    </span>
+    min
+  </div>
+  <div>
+    <span class="countdown font-mono text-4xl">
+      <span style="--value:59;" aria-live="polite" aria-label="59">59</span>
+    </span>
+    sec
+  </div>
+</div>
+
+<div class="flex w-full flex-col">
+  <div class="divider">Default</div>
+  <div class="divider divider-neutral">Neutral</div>
+  <div class="divider divider-primary">Primary</div>
+  <div class="divider divider-secondary">Secondary</div>
+  <div class="divider divider-accent">Accent</div>
+  <div class="divider divider-success">Success</div>
+  <div class="divider divider-warning">Warning</div>
+  <div class="divider divider-info">Info</div>
+  <div class="divider divider-error">Error</div>
+</div>
+
+</body>
+
+</html>
